@@ -38,7 +38,7 @@ A 3D voxel-based game engine built with Python, OpenGL, and ModernGL. Features a
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/VoxelEngine1.git
+git clone https://github.com/soggy8/VoxelEngine1.git
 cd VoxelEngine1
 ```
 
